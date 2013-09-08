@@ -70,8 +70,3 @@ In summary, use Quokka for anything using: ```author -> content <- interactions`
   - a **content** can be included in many channels, but it needs to be primarily inserted in a master channel, the master channel defined its **canonical** url.
 - Multiple authors/collaborators for posts and channels
  
-
-----------
-
-
-> Written with [StackEdit](http://benweet.github.io/stackedit/).
