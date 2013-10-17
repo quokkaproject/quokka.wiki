@@ -1,4 +1,3 @@
-
 # Quokka CMS Project
 
 #### Definition:
@@ -21,6 +20,7 @@ In summary, use Quokka for anything using: ```author -> content <- interactions`
 - Channels
     - Channels are like directories, you can create many channels and sub-channels and include documents in there, channels defines **urls** ```/channel/sub-channel/content.html``` by default in Quokka content is always defined by the **.html** extension, but it can be changed.
     - Channels can have alias, example: ```/entertainment/content.html``` is a content endpoint, if you create aliases in **entertainment** channel ```['diversao', 'diversion', 'fun']``` so the same content will be accessible with any alias as the channel unless it do not conflict with another channel real channel name. ```/fun/content.html``` might work and it can be also useful for internationalization. A channel home page will always have the **canonical url** pointing to the real channel.
+    - channels can be bypassed to render a specific **Content**, in example: You create the **home** channel and set it to render a **flatpage** instead of a **channel** type content list.
     - Channels have a type, a type in channel can be anything, by default Quokka provides **blog**, **portal**, **list**, **grid**. You can create your own type by defining its properties.
         - A channel type is (example blog):
             - title: Blog
