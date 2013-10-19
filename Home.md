@@ -6,21 +6,21 @@ This wiki explains some of the core functionality and system procedures for the 
 
 **Basic:**
 
-* **[Installation](/wiki/Installation)** - Getting the system installed and running
+* **[Installation](wiki/Installation)** - Getting the system installed and running
 
 
 **System Information:**
 
-* **[System & Structure](/wiki/system-and-structure)** - The structure of the system
+* **[System & Structure](wiki/system-and-structure)** - The structure of the system
 
 
 **Plugins**
 
-* **[Plugins](/wiki/plugins)** - Working with plugins
-* **[Snippets] (/wiki/plugin-Snippets)** - Examples
+* **[Plugins](wiki/plugins)** - Working with plugins
+* **[Snippets] (wiki/plugin-Snippets)** - Examples
 
 **Themes**
 
-* **[Themes](/wiki/themes)** - Working with themes
+* **[Themes](wiki/themes)** - Working with themes
 
 
