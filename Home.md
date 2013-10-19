@@ -1,5 +1,5 @@
 ## Welcome to Quokka CMS Docs
-![Logo](/pythonhub/quokka/blob/master/docs/logo.png)
+![Logo](https://github.com/pythonhub/quokka/blob/master/docs/logo.png)
 
 * **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](/pythonhub/quokka#populating-with-sample-data)
 
