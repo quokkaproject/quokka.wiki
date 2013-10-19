@@ -6,7 +6,9 @@ This wiki explains some of the core functionality and system procedures for the 
 
 **Basic:**
 
-* **[Installation](wiki/Installation)** - Getting the system installed and running
+* **[Installation](wiki/installation)** - Getting the system installed and running
+* **[Setup Ubuntu](wiki/setup-ubuntu)** - Setup Ubuntu 12.04, 13.X 32/64Bits
+* **[Setup OpenSUSE](wiki/setup-opensuse)** - Setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
 
 **System Information:**
