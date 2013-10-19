@@ -14,6 +14,9 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[System & Structure](wiki/system-and-structure)** - The structure of the system
 
 
+**Configuring:**
+
+
 **Plugins**
 
 * **[Plugins](wiki/plugins)** - Working with plugins

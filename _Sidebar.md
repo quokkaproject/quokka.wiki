@@ -1,4 +1,6 @@
 ### Getting started
-- Installing
-- running
-- configuring
+- Basic
+- System Information
+- Configuring
+- Plugins
+- Themes
