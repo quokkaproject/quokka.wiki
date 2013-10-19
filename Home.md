@@ -1,6 +1,6 @@
 Welcome to Quokka CMS Docs
 
-**Demo** **[Demo Test](demo.quokkaproject.org)** - Demo CMS
+* **[Quokka Demo](demo.quokkaproject.org)** - Demo CMS
 
 ## Summary
 
