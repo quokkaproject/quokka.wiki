@@ -7,8 +7,8 @@ This wiki explains some of the core functionality and system procedures for the 
 **Basic:**
 
 * **[Installation](wiki/installation)** - Getting the system installed and running
-* **[Setup Ubuntu](wiki/setup-ubuntu)** - Setup Ubuntu 12.04, 13.X 32/64Bits
-* **[Setup OpenSUSE](wiki/setup-opensuse)** - Setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
+* **[Setup Ubuntu](https://github.com/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
+* **[Setup OpenSUSE](https://github.com/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-opensuse.sh)** - Script setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
 
 **System Information:**
