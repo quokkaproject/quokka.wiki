@@ -1,4 +1,5 @@
-`#!/bin/bash
+```
+#!/bin/bash
 # Author: Nilton OS -- www.linuxpro.com.br
 # Version: 0.4
 # Source: https://gist.github.com/jniltinho/6999857
@@ -123,4 +124,5 @@ start uwsgi-emperor
 # stop uwsgi-emperor
 ## to reload quokka only (without restarting uwsgi)
 # touch /etc/uwsgi/quokka.ini
-`
+
+```
