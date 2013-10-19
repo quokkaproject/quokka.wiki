@@ -1,6 +1,6 @@
 Welcome to Quokka CMS Docs
 
-* **[Quokka Demo](demo.quokkaproject.org)** - Demo CMS, [logins](https://github.com/pythonhub/quokka#populating-with-sample-data)
+* **[Quokka Demo](demo.quokkaproject.org)** - Demo CMS, admin [login](https://github.com/pythonhub/quokka#populating-with-sample-data)
 
 ## Summary
 
