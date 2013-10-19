@@ -1,4 +1,4 @@
-Welcome to Quokka CMS Docs
+## Welcome to Quokka CMS Docs
 
 * **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](/pythonhub/quokka#populating-with-sample-data)
 
@@ -24,7 +24,7 @@ This wiki explains some of the core functionality and system procedures for the 
 **Plugins**
 
 * **[Plugins](wiki/plugins)** - Working with plugins
-* **[Snippets] (wiki/plugin-Snippets)** - Examples
+* **[Snippets] (wiki/plugin-snippets)** - Examples
 
 **Themes**
 
