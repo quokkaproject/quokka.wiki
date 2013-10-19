@@ -1,6 +1,6 @@
 Welcome to Quokka CMS Docs
 
-* **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](#populating-with-sample-data)
+* **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](/quokka/wiki#wiki-populating-with-sample-data)
 
 ## Summary
 
