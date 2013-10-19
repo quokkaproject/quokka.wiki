@@ -1,7 +1,6 @@
 ## Welcome to Quokka CMS Docs
-<p align="center">
-<img src="/pythonhub/quokka/blob/master/docs/logo.png" alt="quokka cms" />
-</p>
+
+![image](https://raw.github.com/jniltinho/smb4manager/master/screens/smb4manager_login.png)
 
 * **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](/pythonhub/quokka#populating-with-sample-data)
 
