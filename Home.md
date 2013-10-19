@@ -6,9 +6,6 @@ This wiki explains some of the core functionality and system procedures for the 
 
 **Basic:**
 
-
-* **[Requirements](wiki/requirements)** - Requirements
-
 * **[Installation](wiki/Installation)** - Getting the system installed and running
 
 
