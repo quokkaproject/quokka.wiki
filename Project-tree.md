@@ -1,7 +1,6 @@
 Project tree
 ============
 ```bash
-.
 quokka
 ├── AUTHORS
 ├── docs
