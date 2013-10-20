@@ -10,8 +10,10 @@
 - 32 Bits
 - 64 Bits
 
-### Requirements
+### Python
 - Python 2.7
+
+### Modules Python, Plugins Flask
 - Flask
 - mongoengine
 - Babel
