@@ -11,7 +11,7 @@ Installing and running
 
 > IMPORTANT: Use ```pip install -r requirements.txt``` to install dependencies, some packages are setted to specific versions.
 
-#### On a *nix shell, do:
+#### On a Ubuntu/Debian/CentOS/OpenSUSE shell, do:
 
 ```bash
 ~/$ virtualenv quokka-env
