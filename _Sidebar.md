@@ -1,4 +1,8 @@
-- [Operating Systems](https://github.com/pythonhub/quokka/wiki/Requirements#operating-systems)
+- [Operating Systems](/wiki/Requirements#operating-systems)
+- [Operating Systems](/wiki/Requirements#operating-systems)
+- [Operating Systems](/wiki/Requirements#operating-systems)
+- [Operating Systems](/wiki/Requirements#operating-systems)
+- [Operating Systems](/wiki/Requirements#operating-systems)
 
 #### Architecture
 #### Python
