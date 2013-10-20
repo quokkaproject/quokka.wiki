@@ -3,8 +3,9 @@
 - Debian
 - OpenSUSE
 - CentOS
+- Distros Linux
 
-### architecture
+### Architecture
 - 32 Bits
 - 64 Bits
 
