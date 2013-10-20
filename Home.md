@@ -13,11 +13,14 @@
 
 This wiki explains some of the core functionality and system procedures for the **[Quokka](http://quokkaproject.org)** CMS platform.
 
-**Basic:**
+**Main:**
 
 * **[Installation](wiki/installation)** - Getting the system installed and running
 * **[Requirements](wiki/requirements)** - Requirements of the system
 * **[Project Tree](wiki/project-tree)** - Project tree
+* **[Bugs](/pythonhub/quokka/issues?state=open)** - Bugs and Features
+* **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
+* **[Screencast](wiki/Screencast)** - Screencast Interface
 * **[Setup Ubuntu](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
 * **[Setup OpenSUSE](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-opensuse.sh)** - Script setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
@@ -30,11 +33,4 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Themes](wiki/themes)** - Working with themes
 
-**Screencast**
-* **[Screencast](wiki/Screencast)** - Screencast Interface
 
-**Team and Contributors**
-* **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
-
-**Bugs and Features**
-* **[Bugs](/pythonhub/quokka/issues?state=open)** - Bugs and Features
