@@ -24,8 +24,7 @@ This wiki explains some of the core functionality and system procedures for the 
 
 **Plugins**
 
-* **[Plugins](wiki/plugins)** - Working with plugins
-* **[Snippets] (wiki/plugin-snippets)** - Examples
+* **[Plugins & Modules](wiki/plugins)** - Extending with plugins and modules
 
 **Themes**
 
