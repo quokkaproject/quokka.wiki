@@ -4,9 +4,7 @@ Quokka project
 ### Flask and MongoDB powered CMS
 #### (alpha version, work in progress)
 
-<p align="center">
-<img src="docs/logo.png" alt="quokka cms" />
-</p>
+![logo](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
 
 
 Quokka is a flexible content management platform powered by Python, Flask and MongoDB.
