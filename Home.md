@@ -5,10 +5,6 @@
 * editor@example.com password: editor
 * moderator@example.com password: moderator
 
-
-![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
-
-
 ### Summary
 
 This wiki explains some of the core functionality and system procedures for the **[Quokka](http://quokkaproject.org)** CMS platform.
@@ -24,6 +20,7 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Setup Ubuntu](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
 * **[Setup OpenSUSE](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-opensuse.sh)** - Script setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
+![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
 
 **Plugins**
 
