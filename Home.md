@@ -24,7 +24,8 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Themes](wiki/themes)** - Working with themes
 
-### [Demo](http://demo.quokkaproject.org) - Demo Quokka CMS
+### Demo
+* [Demo](http://demo.quokkaproject.org) - Demo Quokka CMS
 * admin@example.com password: admin
 * editor@example.com password: editor
 * moderator@example.com password: moderator
