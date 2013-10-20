@@ -1,5 +1,6 @@
 - [Operating Systems](Requirements#operating-systems)
 - [Architecture](Requirements#architecture)
+- [Database and Other](Requirements#database-and-other)
 - [Python](Requirements#python)
 - [Modules Python, Plugins Flask](Requirements#modules-python-plugins-flask)
 - [WebServers](Requirements#webservers)
