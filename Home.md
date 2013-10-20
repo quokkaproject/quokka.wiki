@@ -30,4 +30,5 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[Themes](wiki/themes)** - Working with themes
 
-
+**Screencast**
+* **[Screencast](wiki/Screencast)** - Screencast Interface
