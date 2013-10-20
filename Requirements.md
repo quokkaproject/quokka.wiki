@@ -1,0 +1,17 @@
+Requirements
+============
+- Python 2.7
+- Flask
+- mongoengine
+- Babel
+- Flask-Cache
+- Flask-DebugToolbar
+- Flask-Gravatar
+- Flask-HTMLBuilder
+- Flask-Mail
+- Flask-Script
+- Flask-Security
+- Flask-Admin
+- Flask-Testing
+- Flask-WTF
+- Flask-Mongoengine
