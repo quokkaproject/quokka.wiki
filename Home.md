@@ -1,5 +1,7 @@
 ### Summary
 
+![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
+
 **Welcome to Quokka CMS Docs**
 
 This wiki explains some of the core functionality and system procedures for the **[Quokka](http://quokkaproject.org)** CMS platform.
@@ -29,5 +31,3 @@ This wiki explains some of the core functionality and system procedures for the 
 * admin@example.com password: admin
 * editor@example.com password: editor
 * moderator@example.com password: moderator
-
-![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
