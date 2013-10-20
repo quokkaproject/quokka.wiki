@@ -1,0 +1,97 @@
+Quokka project
+===============================================
+
+### Flask and MongoDB powered CMS
+#### (alpha version, work in progress)
+
+
+Installing and running
+======================
+
+> NOTE: Quokka was tested in Linux and MacOs running in virtual-env with Python 2.7.
+
+> Requires Python 2.7+ (Python3 support is planed).
+
+
+
+> IMPORTANT: Use ```pip install -r requirements.txt``` to install dependencies, some packages are setted to specific versions.
+
+#### On a *nix shell, do:
+
+```bash
+~/$ virtualenv quokka-env
+~/$ ... creating virtualenv in quokka-env........
+~/$ cd quokka-env
+~/quokka-env$ source bin/activate
+(quokka-env)~/quokka-env$ git clone https://github.com/pythonhub/quokka
+(quokka-env)~/quokka-env$ ...cloning in to quokka
+(quokka-env)~/quokka-env$ cd quokka
+(quokka-env)~/quokka-env/quokka$ pip install -r requirements.txt
+```
+
+
+#### configure your DATABASE settings
+
+> Note: You need to have mongoDB installed on your server, optionally you can use mongolab.
+
+```bash
+(quokka-env)~/quokka-env/quokka$ youreditor quokka/settings.py
+######## YOUR EDITOR ################
+
+MONGODB_SETTINGS = {'DB': "the_name_of_your_mongo_database"}
+
+######################################
+```
+
+#### Test (optional)
+
+> NOTE: Before running the tests you need to specify a database connection for tests in test_settings.py
+
+```bash
+(quokka-env)~/quokka-env/quokka$ python runtests.py
+...
+----------------------------------------------------------------------
+Ran 400 tests in 0.230s
+
+OK
+
+```
+
+#### Create a super user
+```bash
+(quokka-env)~/quokka-env/quokka$ python manage.py createsuperuser
+Name: Input your name
+Email: You@You.com
+password: ***not1234***
+```
+
+#### Run
+```bash
+(quokka-env)~/quokka-env/quokka$ python manage.py runserver
+17.07 17:06:24 werkzeug     INFO      * Running on http://127.0.0.1:5000/
+```
+
+#### Enjoy!
+
+- Sample home page: http://localhost:5000
+- Admin interface http://localhost:5000/admin
+
+> NOTE: There are **make** commands available for test: make test, run: make run, shell: make shell
+
+
+Populating with sample data
+===========================
+
+You can populate Quokka **Channels**, **Users** and **Posts** with sample data
+
+```bash
+(quokka-env)~/quokka-env/quokka$ python manage.py populate
+```
+
+The above command will add some content and 3 users
+
+- admin@example.com password: admin
+- editor@example.com password: editor
+- moderator@example.com password: moderator
+
+> The populate script is in ```utils/populate``` needs some work to populate using a json or yaml file, can you help?
