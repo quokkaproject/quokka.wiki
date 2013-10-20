@@ -1,3 +1,13 @@
+### Operating Systems
+- Ubuntu
+- Debian
+- OpenSUSE
+- CentOS
+
+### architecture
+- 32 Bits
+- 64 Bits
+
 ### Requirements
 
 - Python 2.7
