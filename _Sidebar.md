@@ -1,6 +1,5 @@
-### Getting started
-- Basic
-- System Information
-- Configuring
-- Plugins
-- Themes
+### Operating Systems
+### Architecture
+### Python
+### Modules Python, Plugins Flask
+
