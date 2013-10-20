@@ -1,4 +1,4 @@
-- [Operating Systems](/Requirements#operating-systems)
+- [Operating Systems](/pythonhub/quokka/wiki/Requirements#operating-systems)
 - [Operating Systems](/wiki/Requirements#operating-systems)
 - [Operating Systems](/wiki/Requirements#operating-systems)
 - [Operating Systems](/wiki/Requirements#operating-systems)
