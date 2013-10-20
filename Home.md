@@ -2,6 +2,11 @@
 
 * **[Quokka Demo](http://demo.quokkaproject.org)** - Demo CMS, admin [login](/pythonhub/quokka#populating-with-sample-data)
 
+- admin@example.com password: admin
+- editor@example.com password: editor
+- moderator@example.com password: moderator
+
+
 ![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
 
 
