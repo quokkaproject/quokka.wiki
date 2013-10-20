@@ -1,14 +1,14 @@
 ### Operating Systems
-- Ubuntu
-- Debian
-- OpenSUSE
+- Ubuntu 12.04 (tested)
+- Debian 7 (tested)
+- OpenSUSE 12.2,12.3,13.1 (tested)
 - CentOS
 - Distros Linux
 - MacOs
 
 ### Architecture
-- 32 Bits
-- 64 Bits
+- 32 Bits (tested)
+- 64 Bits (tested)
 
 ### Database and Other
 - MongoDB 2.0+
