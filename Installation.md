@@ -64,6 +64,9 @@ password: ***not1234***
 ```bash
 (quokka-env)~/quokka-env/quokka$ python manage.py runserver
 17.07 17:06:24 werkzeug     INFO      * Running on http://127.0.0.1:5000/
+## Or
+(quokka-env)~/quokka-env/quokka$ python manage.py runserver --host 0.0.0.0
+ * Running on http://0.0.0.0:5000/
 ```
 
 #### Enjoy!
