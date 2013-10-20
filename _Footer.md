@@ -1,4 +1,6 @@
-Quokka CMS - Join and contribute!
+**Quokka CMS - Join and contribute!**
+
+
 ![python](https://raw.github.com/pythonhub/quokka/master/docs/python_powered.png)
 &nbsp;
 ![flask](https://raw.github.com/pythonhub/quokka/master/docs/flask_powered.png)
