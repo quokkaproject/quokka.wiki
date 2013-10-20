@@ -9,7 +9,7 @@
 ![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
 
 
-## Summary
+### Summary
 
 This wiki explains some of the core functionality and system procedures for the **[Quokka](http://quokkaproject.org)** CMS platform.
 
