@@ -8,6 +8,7 @@ This wiki explains some of the core functionality and system procedures for the 
 
 ##### **Main:**
 
+* **[About](wiki/about)** - About Quokka Project
 * **[Installation](wiki/installation)** - Getting the system installed and running
 * **[Requirements](wiki/requirements)** - Requirements of the system
 * **[Project Tree](wiki/project-tree)** - Project tree
