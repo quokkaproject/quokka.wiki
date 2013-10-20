@@ -1,2 +1,2 @@
-- [Home](wiki)
+- [Home](https://github.com/pythonhub/quokka/wiki#summary)
 - [Demo](http://demo.quokkaproject.org/)
