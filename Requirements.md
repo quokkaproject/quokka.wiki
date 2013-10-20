@@ -36,6 +36,7 @@
 - Flask-Mongoengine
 
 ### WebServers
+- Flask (Standalone Webserver)
 - Nginx
 - uWSGI
 - Gunicorn
