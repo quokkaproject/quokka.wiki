@@ -1,4 +1,4 @@
 - [Operating Systems](/pythonhub/quokka/wiki/Requirements#operating-systems)
-- [Architecture](/wiki/Requirements#orchitecture)
+- [Architecture](/wiki/Requirements#architecture)
 - [Python](/wiki/Requirements#python)
 - [Modules Python, Plugins Flask](/wiki/Requirements#operating-systems)
