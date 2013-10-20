@@ -1,6 +1,3 @@
-Quokka project
-===============================================
-
 ### Flask and MongoDB powered CMS
 #### (alpha version, work in progress)
 
