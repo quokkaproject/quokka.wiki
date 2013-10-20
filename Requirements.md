@@ -4,13 +4,13 @@
 - OpenSUSE
 - CentOS
 - Distros Linux
+- MacOs
 
 ### Architecture
 - 32 Bits
 - 64 Bits
 
 ### Requirements
-
 - Python 2.7
 - Flask
 - mongoengine
