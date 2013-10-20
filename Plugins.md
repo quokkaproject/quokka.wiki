@@ -24,3 +24,12 @@ quokka/modules
 
 
 > **Important** - read more about developing modules in the docs, to avoid name conflicts your module should follow the naming pattern described in docs.
+
+
+Installing modules
+===================
+**There is no need to install** or include your modules in config files or change quokka code to load the module.
+
+Just drop your module package in **quokka/modules** restart your server and done!
+
+Quokka admin also provides a web interface for admin-users to install and ENABLE/DISABLE modules.
