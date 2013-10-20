@@ -10,10 +10,16 @@
 - 32 Bits
 - 64 Bits
 
+### Database and Other
+- MongoDB 2.0+
+- Git
+
 ### Python
 - Python 2.7
 
 ### Modules Python, Plugins Flask
+- python-virtualenv
+- python-pip
 - Flask
 - mongoengine
 - Babel
