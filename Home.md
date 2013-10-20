@@ -18,7 +18,8 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Setup OpenSUSE](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-opensuse.sh)** - Script setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
 
-**Features:**
+##### **Features:**
+
 * **[Plugins & Modules](wiki/plugins)** - Extending with plugins and modules
 * **[Themes](wiki/themes)** - Working with themes
 
