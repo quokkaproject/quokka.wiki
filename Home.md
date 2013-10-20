@@ -37,4 +37,4 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
 
 **Bugs and Features**
-* **[Bugs & Features](/pythonhub/quokka/issues?state=open)
+* **[Bugs](/pythonhub/quokka/issues?state=open)** - Bugs and Features
