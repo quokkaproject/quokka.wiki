@@ -26,7 +26,7 @@ This wiki explains some of the core functionality and system procedures for the 
 
 
 ### Demo
-* [Demo](http://demo.quokkaproject.org) - Demo Quokka CMS
+* [Demo](http://demo.quokkaproject.org) - Try the Demo Quokka CMS
 * admin@example.com password: admin
 * editor@example.com password: editor
 * moderator@example.com password: moderator
