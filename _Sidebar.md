@@ -1,2 +1,2 @@
-- [Summary](https://github.com/pythonhub/quokka/wiki#summary)
-- [Demo](http://demo.quokkaproject.org/)
+- [Summary](/pythonhub/quokka/wiki#summary)
+- [Demo](/pythonhub/quokka/wiki#demo)
