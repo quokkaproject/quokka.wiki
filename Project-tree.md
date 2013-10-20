@@ -1,0 +1,173 @@
+Project tree
+============
+```bash
+.
+quokka
+├── Makefile
+├── manage.py
+├── quokka
+│   ├── babel
+│   │   ├── babel.bat
+│   │   ├── babel.ini
+│   │   ├── babel.sh
+│   │   └── quokka.pot
+│   ├── bin
+│   │   ├── __init__.py
+│   │   └── quokka-admin.py
+│   ├── contrib
+│   │   └── __init__.py
+│   ├── core
+│   │   ├── admin
+│   │   │   ├── __init__.py
+│   │   │   ├── models.py
+│   │   │   └── views.py
+│   │   ├── app.py
+│   │   ├── db.py
+│   │   ├── __init__.py
+│   │   ├── middleware.py
+│   │   ├── models.py
+│   │   ├── templates.py
+│   │   ├── views.py
+│   │   └── widgets.py
+│   ├── ext
+│   │   ├── babel.py
+│   │   ├── before_request.py
+│   │   ├── blueprints.py
+│   │   ├── context_processors.py
+│   │   ├── error_handlers.py
+│   │   ├── fixtures.py
+│   │   ├── generic.py
+│   │   ├── __init__.py
+│   │   ├── template_filters.py
+│   │   ├── themes.py
+│   │   └── views.py
+│   ├── media
+│   │   ├── files
+│   │   └── images
+│   │       ├── 2PsPN.jpeg
+│   │       ├── 2PsPN_thumb.jpg
+│   │       ├── dopy.png
+│   │       ├── dopy_thumb.jpg
+│   │       ├── period.jpg
+│   │       ├── period_thumb.jpg
+│   │       ├── quokka_beach.jpg
+│   │       └── quokka_beach_thumb.jpg
+│   ├── modules
+│   │   ├── accounts
+│   │   │   ├── admin.py
+│   │   │   ├── commands.py
+│   │   │   ├── __init__.py
+│   │   │   └── models.py
+│   │   ├── __init__.py
+│   │   └── posts
+│   │       ├── admin.py
+│   │       ├── commands.py
+│   │       ├── __init__.py
+│   │       ├── models.py
+│   │       ├── tasks.py
+│   │       ├── template_filters.py
+│   │       ├── templates
+│   │       │   └── posts
+│   │       │       ├── detail.html
+│   │       │       └── list.html
+│   │       └── views.py
+│   ├── static
+│   │   ├── admin
+│   │   │   └── custom.js
+│   │   ├── css
+│   │   │   └── main.css
+│   │   ├── favicon.ico
+│   │   ├── img
+│   │   │   └── logo.png
+│   │   ├── js
+│   │   │   └── main.js
+│   │   ├── robots.txt
+│   │   └── tinymce
+│   ├── templates
+│   │   ├── admin
+│   │   │   ├── base.html
+│   │   │   ├── custom
+│   │   │   │   ├── create.html
+│   │   │   │   ├── edit.html
+│   │   │   │   └── _lib.html
+│   │   │   ├── denied.html
+│   │   │   └── index.html
+│   │   ├── base.html
+│   │   ├── content
+│   │   │   ├── detail.html
+│   │   │   └── list.html
+│   │   ├── errors
+│   │   │   ├── access_forbidden.html
+│   │   │   ├── method_not_allowed.html
+│   │   │   ├── page_not_found.html
+│   │   │   └── server_error.html
+│   │   ├── _forms.html
+│   │   ├── _menu.html
+│   │   └── security
+│   │       ├── change_password.html
+│   │       ├── email
+│   │       │   ├── change_notice.html
+│   │       │   ├── change_notice.txt
+│   │       │   ├── confirmation_instructions.html
+│   │       │   ├── confirmation_instructions.txt
+│   │       │   ├── login_instructions.html
+│   │       │   ├── login_instructions.txt
+│   │       │   ├── reset_instructions.html
+│   │       │   ├── reset_instructions.txt
+│   │       │   ├── reset_notice.html
+│   │       │   ├── reset_notice.txt
+│   │       │   ├── welcome.html
+│   │       │   └── welcome.txt
+│   │       ├── forgot_password.html
+│   │       ├── login_user.html
+│   │       ├── _macros.html
+│   │       ├── _menu.html
+│   │       ├── _messages.html
+│   │       ├── register_user.html
+│   │       ├── reset_password.html
+│   │       ├── send_confirmation.html
+│   │       └── send_login.html
+│   ├── tests
+│   │   ├── __init__.py
+│   │   ├── test_basic.py
+│   │   └── test_text_utils.py
+│   ├── themes
+│   │   └── default
+│   │       ├── favicon.ico
+│   │       ├── img
+│   │       │   └── logo.png
+│   │       ├── info.json
+│   │       ├── license.txt
+│   │       ├── static
+│   │       │   ├── css
+│   │       │   │   └── main.css
+│   │       │   └── js
+│   │       │       └── main.js
+│   │       └── templates
+│   │           ├── base.html
+│   │           ├── content
+│   │           │   ├── detail.html
+│   │           │   └── list.html
+│   │           └── _helpers.html
+│   ├── __init__.py
+│   ├── local_settings.py
+│   ├── test_settings.py
+│   ├── settings.py
+│   └── utils
+│       ├── dateformat.py
+│       ├── __init__.py
+│       ├── populate.py
+│       ├── routing.py
+│       ├── settings.py
+│       ├── text.py
+│       └── translation.py
+├── README.md
+├── requirements.txt
+├── roadmap.md
+├── run.py
+├── runtests.py
+├── setup.py
+└── wsgi.py
+
+97 directories, 242 files
+```
