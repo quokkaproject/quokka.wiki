@@ -1,2 +1,2 @@
-- [Home](home)
+- [Home](wiki)
 - [Demo](http://demo.quokkaproject.org/)
