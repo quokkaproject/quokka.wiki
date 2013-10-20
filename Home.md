@@ -34,4 +34,7 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Screencast](wiki/Screencast)** - Screencast Interface
 
 **Team and Contributors**
-* **[Team](https://github.com/pythonhub/quokka/graphs/contributors)** - Team and Contributors
+* **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
+
+**Bugs and Features**
+* **[Bugs & Features](/pythonhub/quokka/issues?state=open)
