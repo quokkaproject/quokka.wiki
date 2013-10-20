@@ -1,6 +1,6 @@
 ## Welcome to Quokka CMS Docs
 
-## [Demo](http://demo.quokkaproject.org) - Demo CMS
+### [Demo](http://demo.quokkaproject.org) - Demo CMS
 * admin@example.com password: admin
 * editor@example.com password: editor
 * moderator@example.com password: moderator
