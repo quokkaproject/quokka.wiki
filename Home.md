@@ -6,7 +6,7 @@
 
 This wiki explains some of the core functionality and system procedures for the **[Quokka](http://quokkaproject.org)** CMS platform.
 
-**Main:**
+##### **Main:**
 
 * **[Installation](wiki/installation)** - Getting the system installed and running
 * **[Requirements](wiki/requirements)** - Requirements of the system
