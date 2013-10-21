@@ -1,6 +1,6 @@
 # How to fix commom problems
 
-## When uploading an image IOError: jpeg encoder not found
+### When uploading an image IOError: jpeg encoder not found
 
 To fix that problem do the following:  
 
