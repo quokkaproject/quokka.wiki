@@ -1,4 +1,4 @@
-In your [customized settings](wiki/Settings) include
+In your [customized settings](Settings) include
 
 ```python
 MAIL_SERVER = 'smtp.gmail.com'
