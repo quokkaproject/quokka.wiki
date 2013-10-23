@@ -6,7 +6,7 @@ To fix that problem do the following:
 
 **Ubuntu/Debian**
 ```
-sudo apt-get install libjpeg-dev
+sudo apt-get install libjpeg-dev python-imaging
 
 ## Fix Error Ubuntu:
 sudo ln -s /usr/lib/`uname -i`-linux-gnu/libfreetype.so /usr/lib/
@@ -22,7 +22,7 @@ sudo yum install -y libjpeg-devel
 
 **OpenSUSE**
 ```
-zypper in -y libjpeg8-devel
+zypper in -y libjpeg8-devel python-imaging
 ```
 
 Now activate your quokka virtual env and reinstall Pillow
