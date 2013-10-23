@@ -10,7 +10,7 @@ You have 2 layers of settings customization, the later is the best one.
 
 #### 1. Using **local_settings**
 
-If you need to override any settings you can create a file located in **quokka/local_settings.py** (quokka provides an example.localsettings.py justa rename and customize). Any UPPER_CASE_VALUE inserted on this file will be inserted or updated in app settings.
+If you need to override any settings you can create a file located in **quokka/local_settings.py** (quokka provides an example.localsettings.py just rename and customize). Any UPPER_CASE_VALUE inserted on this file will be inserted or updated in app settings.
 
 #### 2. Using environment variable to define settings path (recommended)
 
@@ -29,7 +29,7 @@ export QUOKKA_SETTINGS=/etc/quokka_settings.cfg
 and then **/etc/quokka_settings.cfg**
 
 ```python
-MONGODB_SETTINGS = {"DB": "my_database", "USER": "myname", "PASSWORD": "123456"}
+MONGODB_SETTINGS = {"DB": "my_database", "USERNAME": "myname", "PASSWORD": "123456"}
 DEBUG = True
 DEBUG_TOOLBAR_ENABLED = True
 ```
