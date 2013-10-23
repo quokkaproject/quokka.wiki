@@ -79,7 +79,7 @@ password: ***not1234***
 
 > NOTE: There are **make** commands available for testing: make test, running: make run and for shell: make shell
 
-> NOTE: You have to setup your [smtp config](smtp-setup) in order to have the user registration and remember password functions working 
+> NOTE: You have to setup your [smtp config](smtp-config) in order to have the user registration and remember password functions working 
 
 
 Populating with sample data
