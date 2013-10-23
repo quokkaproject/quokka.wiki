@@ -7,6 +7,12 @@ To fix that problem do the following:
 **Ubuntu/Debian**
 ```
 sudo apt-get install libjpeg-dev
+
+## Fix Error Ubuntu:
+sudo ln -s /usr/lib/`uname -i`-linux-gnu/libfreetype.so /usr/lib/
+sudo ln -s /usr/lib/`uname -i`-linux-gnu/libjpeg.so /usr/lib/
+sudo ln -s /usr/lib/`uname -i`-linux-gnu/libz.so /usr/lib/
+
 ```
 
 **Centos** 
