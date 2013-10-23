@@ -1,4 +1,4 @@
 - [Summary](/pythonhub/quokka/wiki#summary)
 - [Features](/pythonhub/quokka/wiki#features)
 - [Try the Demo](/pythonhub/quokka/wiki#demo)
-- [Bugs](/pythonhub/quokka/issues)
+- [Issues](/pythonhub/quokka/issues)
