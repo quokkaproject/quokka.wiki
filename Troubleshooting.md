@@ -4,14 +4,19 @@
 
 To fix that problem do the following:  
 
-ubuntu/debian  
+**Ubuntu/Debian**
 ```
 sudo apt-get install libjpeg-dev
 ```
 
-Centos  
+**Centos** 
 ```
 sudo yum install -y libjpeg-devel
+```
+
+**OpenSUSE**
+```
+zypper in -y libjpeg8-devel
 ```
 
 Now activate your quokka virtual env and reinstall Pillow
