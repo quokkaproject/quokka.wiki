@@ -29,8 +29,11 @@ Installing and running
 
 > Note: You need to have mongoDB installed on your server, optionally you can use mongolab.
 
+- [MongoDB Security](wiki/Mongo-DB-Security)
+- [Settings in Quokka CMS](wiki/settings)
+
 ```bash
-(quokka-env)~/quokka-env/quokka$ youreditor quokka/settings.py
+(quokka-env)~/quokka-env/quokka$ youreditor quokka/local_settings.py
 ######## YOUR EDITOR ################
 
 MONGODB_SETTINGS = {'DB': "the_name_of_your_mongo_database"}
@@ -74,7 +77,9 @@ password: ***not1234***
 - Sample home page: http://localhost:5000
 - Admin interface http://localhost:5000/admin
 
-> NOTE: There are **make** commands available for test: make test, run: make run, shell: make shell
+> NOTE: There are **make** commands available for testing: make test, running: make run and for shell: make shell
+
+> NOTE: You have to setup your [smtp config](wiki/smtp-setup) in order to have the user registration and remember password functions working 
 
 
 Populating with sample data
