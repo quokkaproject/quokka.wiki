@@ -8,11 +8,11 @@ There is also a file called **quokka/test_settings** which is a default file for
 
 You have 2 layers of settings customization, the later is the best one.
 
-#### Using **local_settings**
+#### 1. Using **local_settings**
 
 If you need to override any settings you can create a file located in **quokka/local_settings.py** (quokka provides an example.localsettings.py justa rename and customize). Any UPPER_CASE_VALUE inserted on this file will be inserted or updated in app settings.
 
-#### Using environment variable to define settings path (recommended)
+#### 2. Using environment variable to define settings path (recommended)
 
 Create a file anywhere in your O.S, example: **/etc/quokka_settings.cfg**, the recommendation is to use the .cfg extension but the file is pure Python and any UPPER_CASE_VALUE will be inserted or updated in the app settings.
 
