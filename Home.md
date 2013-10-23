@@ -13,7 +13,7 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Settings](wiki/settings)** - Configuring app settings variables
 * **[Requirements](wiki/requirements)** - Requirements of the system
 * **[Project Tree](wiki/project-tree)** - Project tree
-* **[Bugs](/pythonhub/quokka/issues?state=open)** - Bugs and Features
+* **[Issues](/pythonhub/quokka/issues?state=open)** - Bugs and requests for features
 * **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
 * **[Screencast](wiki/Screencast)** - Screencast Interface
 * **[Setup Ubuntu](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
