@@ -10,6 +10,7 @@ This wiki explains some of the core functionality and system procedures for the 
 
 * **[About](wiki/about)** - About Quokka Project
 * **[Installation](wiki/installation)** - Getting the system installed and running
+* **[Settings](wiki/settings)** - Configuring app settings variables
 * **[Requirements](wiki/requirements)** - Requirements of the system
 * **[Project Tree](wiki/project-tree)** - Project tree
 * **[Bugs](/pythonhub/quokka/issues?state=open)** - Bugs and Features
