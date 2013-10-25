@@ -74,30 +74,31 @@ This theme is <a href="{{ theme_get_info('website'}}">
 By default, this will first check if that’s direct theme information, then it will check if it’s part of the options dictionary of the theme.
 
 ### info.json Fields
-application : required
-This is the application’s identifier. Exactly what identifier you need to use varies between applications.
-identifier : required
-The theme’s identifier. It should be a Python identifier (starts with a letter or underscore, the rest can be letters, underscores, or numbers) and should match the name of the theme’s folder.
-name : required
-A human-readable name for the theme.
-author : required
-The name of the theme’s author, that is, you. It does not have to include an e-mail address, and should be displayed verbatim.
-description
-A description of the theme in a few sentences. If you can write multiple languages, you can include additional fields in the form description_lc, where lc is a two-letter language code like es or de. They should contain the description, but in the indicated language.
-website
-The URL of the theme’s Web site. This can be a Web site specifically for this theme, Web site for a collection of themes that includes this theme, or just the author’s Web site.
-license
-A simple phrase indicating your theme’s license, like GPL, MIT/X11, Public Domain, or Creative Commons BY-SA 3.0. You can put the full license’s text in the license.txt file.
-license_url
-If you don’t want to include the full text in the license.txt file, you can include a URL for a Web site where the text can be viewed. This is good for long licenses like the GPL or Creative Commons licenses.
-preview
-A preview image for the theme. This should be the filename for an image within the static directory.
-doctype
-The version of HTML used by the theme. It can be html4, html5, or xhtml. The application can use this to do things like switch the output format of a markup generator. (The default if this is left out is html5 to be safe. HTML5 is used by the majority of Flask users, so it’s best to use it.)
-version
-This is simply to make it easier to distinguish between what version of your theme people are using. It’s up to the theme/layout to decide whether or not to show this, though.
-options
-If this is given, it should be a dictionary (object in JSON parlance) containing application-specific options. You will need to check the application’s docs to see what options it uses. (For example, an application like a pastebin or wiki that highlights source code may want the theme to specify a default Pygments style in the options.)
+
+- application : required
+    This is the application’s identifier. Exactly what identifier you need to use varies between applications.
+- identifier : required
+    The theme’s identifier. It should be a Python identifier (starts with a letter or underscore, the rest can be letters, underscores, or numbers) and should match the name of the theme’s folder.
+- name : required
+    A human-readable name for the theme.
+- author : required
+    The name of the theme’s author, that is, you. It does not have to include an e-mail address, and should be displayed verbatim.
+- description
+    A description of the theme in a few sentences. If you can write multiple languages, you can include additional fields in the form description_lc, where lc is a two-letter language code like es or de. They should contain the description, but in the indicated language.
+- website
+    The URL of the theme’s Web site. This can be a Web site specifically for this theme, Web site for a collection of themes that includes this theme, or just the author’s Web site.
+- license
+    A simple phrase indicating your theme’s license, like GPL, MIT/X11, Public Domain, or Creative Commons BY-SA 3.0. You can put the full license’s text in the license.txt file.
+- license_url
+    If you don’t want to include the full text in the license.txt file, you can include a URL for a Web site where the text can be viewed. This is good for long licenses like the GPL or Creative Commons licenses.
+- preview
+    A preview image for the theme. This should be the filename for an image within the static directory.
+- doctype
+    The version of HTML used by the theme. It can be html4, html5, or xhtml. The application can use this to do things like switch the output format of a markup generator. (The default if this is left out is html5 to be safe. HTML5 is used by the majority of Flask users, so it’s best to use it.)
+- version
+    This is simply to make it easier to distinguish between what version of your theme people are using. It’s up to the theme/layout to decide whether or not to show this, though.
+- options
+    If this is given, it should be a dictionary (object in JSON parlance) containing application-specific options. You will need to check the application’s docs to see what options it uses. (For example, an application like a pastebin or wiki that highlights source code may want the theme to specify a default Pygments style in the options.)
 
 
 ### Tips for Theme Writers
