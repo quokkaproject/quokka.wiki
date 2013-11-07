@@ -4,7 +4,10 @@ Admin interface
 Admin interface is powered by Flask-Admin customized with access control and theme tweaks.
 
 Listing
-![admin_list](https://raw.github.com/pythonhub/quokka/master/docs/admin_list.png)
+![admin_list](http://pythonhub.github.io/quokka/images/post_list.png)
+
+Media
+![admin_media](http://pythonhub.github.io/quokka/images/media.png)
 
 Posting
-![admin_overview](https://raw.github.com/pythonhub/quokka/master/docs/admin_overview.png)
+![admin_post](http://pythonhub.github.io/quokka/images/new_post.png)
