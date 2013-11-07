@@ -40,6 +40,30 @@ If you are contributing to Quokka and want to run tests you can also set the **t
 export QUOKKATEST_SETTINGS=/path/test_settings.cfg
 ```
 
+### uWSGI
+
+If running uWSGI you can set the env var in your .ini file ```env = QUOKKA_SETTINGS=/path/to/quokka_settings.cfg```
+
+```
+root@QuokkaServer:~# cat /etc/uwsgi/quokka.ini 
+[uwsgi]
+chmod-socket = 666
+virtualenv = /home/quokka/quokka-env
+mount  = /=wsgi:application
+chdir  = /home/quokka/quokka-env/quokka
+socket = /home/quokka/quokka-env/quokka/logs/%n.socket
+stats  = /home/quokka/quokka-env/quokka/logs/%n.stats.socket
+logto  = /home/quokka/quokka-env/quokka/logs/%n.log
+workers = 4
+uid = quokka
+gid = quokka
+max-requests = 2000
+limit-as = 512
+reload-on-as = 256
+reload-on-rss = 192
+env = QUOKKA_SETTINGS=/home/quokka/quokka_settings.cfg
+```
+
 ### Settings variables
 
 **TODO: a table with all variables explained**
