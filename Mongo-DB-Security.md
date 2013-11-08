@@ -46,5 +46,25 @@ or if you are running on console
 mongod --config /etc/mongod.conf
 ```
 
+## Using A User: Authenticate
 
+To “login” as a user you’ll need to authenticate, simply use …
 
+```bash
+> db.auth("admin", "Sup3rG00dP@azzword")
+```
+
+You can also authenticate via the command line using the mongo parameters below …
+
+```bash
+  -u [ --username ] arg username for authentication
+  -p [ --password ] arg password for authentication
+```
+
+Changing Passwords
+
+To change the password simply run the addUser command again with a new password.
+
+```bash
+> db.addUser("web", "wayGooderPass", true)
+```
