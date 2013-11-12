@@ -54,4 +54,6 @@ ADMIN_EXTRA_VIEWS = [
 ]
 ```
 
+## an example:
 
+![dashboard](http://quokkaproject.org/images/admin_dashboard.png)
