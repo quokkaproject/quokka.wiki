@@ -24,6 +24,7 @@ Installing and running
 (quokka-env)~/quokka-env/quokka$ pip install -r requirements.txt
 ```
 
+> Troubleshooting: If you have any problem installing PIL/Pillow on debian/ubuntu systems, please install **python-dev** sudo apt-get install python-dev. If any other problem installing please try [Troubleshooting page](wiki/Troubleshooting) or open an issue.
 
 #### configure your DATABASE settings
 
