@@ -27,5 +27,5 @@ Current features
 - Role Based Access control for content and admin interface
 - Admin file browser
 - Tinymce WISIWYG Editor
-- Mobile detect middleware (if needed, defaut is responsible)
+- Mobile detect middleware (if needed, default is responsible)
 - Multi themes based in [Flask themes](https://flask-themes2.readthedocs.org/en/latest/)
