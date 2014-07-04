@@ -97,5 +97,3 @@ The above command will add some content and 3 users
 - admin@example.com password: admin
 - editor@example.com password: editor
 - moderator@example.com password: moderator
-
-> The populate script is in ```utils/populate``` needs some work to populate using a json or yaml file, can you help?
