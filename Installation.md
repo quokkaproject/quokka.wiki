@@ -97,3 +97,38 @@ The above command will add some content and 3 users
 - admin@example.com password: admin
 - editor@example.com password: editor
 - moderator@example.com password: moderator
+
+
+## NOTE:
+
+After installing you can have trouble uploading JPEG images in ubuntu
+
+libjpeg-dev is required to be able to process jpegs with pillow (or PIL), so you need to install it and then recompile pillow. It also seems that libjpeg8-dev is needed on Ubuntu 14.04
+
+If you're still using PIL then you should really be using pillow these days though, so first pip uninstall PIL before following these instructions to switch, or if you have a good reason for sticking with PIL then replace "pillow" with "PIL" in the below).
+
+On Ubuntu:
+
+# install libjpeg-dev with apt
+    sudo apt-get install libjpeg-dev
+
+# reinstall pillow
+    pip install -I pillow
+
+If that doesn't work, try one of the below, depending on whether you are on 64bit or 32bit Ubuntu (thanks Charles Offenbacher for pointing out this differs for 32bit).
+
+For Ubuntu x64:
+
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libjpeg.so /usr/lib
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libfreetype.so /usr/lib
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libz.so /usr/lib
+
+Or for Ubuntu 32bit:
+
+    sudo ln -s /usr/lib/i386-linux-gnu/libjpeg.so /usr/lib/
+    sudo ln -s /usr/lib/i386-linux-gnu/libfreetype.so.6 /usr/lib/
+    sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/
+
+Then reinstall pillow:
+
+    pip install -I pillow
