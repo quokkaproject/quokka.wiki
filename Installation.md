@@ -5,7 +5,7 @@ Installing and running
 
 > NOTE: Quokka was tested in Linux and MacOs running in virtual-env with Python 2.7.
 
-> Requires Python 2.7+ (Python3 support is planed).
+> Requires Python 2.7+ (or Python 3.4.+).
 
 
 
