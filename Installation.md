@@ -24,6 +24,16 @@ Installing and running
 (quokka-env)~/quokka-env/quokka$ pip install -r requirements.txt
 ```
 
+#### On a Windows (7/8) machine cmd prompt, do:
+'''
+Step by step how to install
+- pip
+- virtualenv
+- how create virtualenv environment
+
+'''
+
+
 > Troubleshooting: If you have any problem installing PIL/Pillow on debian/ubuntu systems, please install **python-dev** sudo apt-get install python-dev. If any other problem installing please try [Troubleshooting page](Troubleshooting) or open an issue.
 
 #### configure your DATABASE settings
