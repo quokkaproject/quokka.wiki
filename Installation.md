@@ -25,6 +25,8 @@ Installing and running
 ```
 
 > Troubleshooting: If you have any problem installing PIL/Pillow on debian/ubuntu systems, please install **python-dev** sudo apt-get install python-dev. If any other problem installing please try [Troubleshooting page](Troubleshooting) or open an issue.
+
+
 #### On a Windows (7/8) machine cmd prompt, do:
 (Create a Virtualenv environment for the project)
 
