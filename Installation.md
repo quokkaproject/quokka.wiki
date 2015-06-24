@@ -46,6 +46,7 @@ C:\Users\MyUserName\quokka\quokka-env\Scripts activate
 (quokka-env) C:\Users\MyUserName\quokka\quokka-env\Scripts
 ```
 
+> NOTE: Please note that some errors may occur to use/activate virtualenv if your path for quokka-project PATH have spaces. Older versions of Windows (Yes, you're included XP) might cause this errors when having spaces in project PATH.
 
 #### configure your DATABASE settings
 
