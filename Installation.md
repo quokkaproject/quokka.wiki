@@ -30,12 +30,20 @@ Installing and running
 #### On a Windows (7/8) machine cmd prompt, do:
 (Create a Virtualenv environment for the project)
 
-
 ```
 C:\Users\MyUserName\quokka>virtualenv quokka-env
 Using base prefix 'C:\\Python34'
 New python executable in quokka-env\Scripts\python.exe
 Installing setuptools, pip, wheel...done.
+```
+
+
+(Activate your quokka-env environment)
+
+```
+C:\Users\MyUserName\quokka>cd quokka-env\Scripts
+C:\Users\MyUserName\quokka\quokka-env\Scripts activate
+(quokka-env) C:\Users\MyUserName\quokka\quokka-env\Scripts
 ```
 
 
