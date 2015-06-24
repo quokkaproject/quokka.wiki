@@ -25,6 +25,7 @@ Installing and running
 ```
 
 #### On a Windows (7/8) machine cmd prompt, do:
+(Create a Virtualenv environment for the project)
 ```
 C:\Users\MyUserName\quokka>virtualenv quokka-env
 Using base prefix 'C:\\Python34'
