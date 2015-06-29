@@ -32,7 +32,7 @@ Installing and running
 
 ```
 C:\Users\MyUserName\quokka>virtualenv quokka-env
-Using base prefix 'C:\\Python34'
+Using base prefix 'C:\\Python27'
 New python executable in quokka-env\Scripts\python.exe
 Installing setuptools, pip, wheel...done.
 ```
