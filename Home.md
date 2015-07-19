@@ -16,7 +16,7 @@ This wiki explains some of the core functionality and system procedures for the 
 * **[Issues](/pythonhub/quokka/issues?state=open)** - Bugs and requests for features
 * **[Team](/pythonhub/quokka/graphs/contributors)** - Team and Contributors
 * **[Screencast](wiki/Screencast)** - Screencast Interface
-* **[Setup Ubuntu](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
+* **[Setup Ubuntu](/quokkaproject/quokka/blob/development/etc/scripts/setup-quokka-nginx-uwsgi-ubuntu.sh)** - Script setup Ubuntu 12.04, 13.X 32/64Bits
 * **[Setup OpenSUSE](/pythonhub/quokka/blob/master/quokka/contrib/scripts/setup-quokka-nginx-uwsgi-opensuse.sh)** - Script setup OpenSUSE, 12.2, 12.3, 13.1 32/64Bits
 
 
