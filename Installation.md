@@ -139,17 +139,12 @@ On Ubuntu:
 
 If that doesn't work, try one of the below, depending on whether you are on 64bit or 32bit Ubuntu (thanks Charles Offenbacher for pointing out this differs for 32bit).
 
-For Ubuntu x64:
+For Ubuntu 32/64 Bits:
 
-    sudo ln -s /usr/lib/x86_64-linux-gnu/libjpeg.so /usr/lib
-    sudo ln -s /usr/lib/x86_64-linux-gnu/libfreetype.so /usr/lib
-    sudo ln -s /usr/lib/x86_64-linux-gnu/libz.so /usr/lib
+    sudo ln -s /usr/lib/`uname -i`-linux-gnu/libfreetype.so /usr/lib/
+    sudo ln -s /usr/lib/`uname -i`-linux-gnu/libjpeg.so /usr/lib/
+    sudo ln -s /usr/lib/`uname -i`-linux-gnu/libz.so /usr/lib/
 
-Or for Ubuntu 32bit:
-
-    sudo ln -s /usr/lib/i386-linux-gnu/libjpeg.so /usr/lib/
-    sudo ln -s /usr/lib/i386-linux-gnu/libfreetype.so.6 /usr/lib/
-    sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/
 
 Then reinstall pillow:
 
