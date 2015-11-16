@@ -1,5 +1,4 @@
 ### Summary
-
 ![image](https://raw.github.com/pythonhub/quokka/master/docs/logo.png)
 
 **Welcome to Quokka CMS Docs**
