@@ -9,7 +9,7 @@ Installing and running
 
 
 
-> IMPORTANT: Use ```pip install -r requirements.txt``` to install dependencies, some packages are setted to specific versions.
+> IMPORTANT: Use ```pip install -r requirements/requirements.txt``` to install dependencies, some packages are setted to specific versions.
 
 #### On a Ubuntu/Debian/CentOS/OpenSUSE shell, do:
 
@@ -21,7 +21,7 @@ Installing and running
 (quokka-env)~/quokka-env$ git clone https://github.com/pythonhub/quokka
 (quokka-env)~/quokka-env$ ...cloning in to quokka
 (quokka-env)~/quokka-env$ cd quokka
-(quokka-env)~/quokka-env/quokka$ pip install -r requirements.txt
+(quokka-env)~/quokka-env/quokka$ pip install -r requirements/requirements.txt
 ```
 
 > Troubleshooting: If you have any problem installing PIL/Pillow on debian/ubuntu systems, please install **python-dev** sudo apt-get install python-dev. If any other problem installing please try [Troubleshooting page](Troubleshooting) or open an issue.
