@@ -80,7 +80,7 @@ OK
 
 #### Create a super user
 ```bash
-(quokka-env)~/quokka-env/quokka$ python manage.py createsuperuser
+(quokka-env)~/quokka-env/quokka$ python manage.py accounts_createsuperuser
 Name: Input your name
 Email: You@You.com
 password: ***not1234***
