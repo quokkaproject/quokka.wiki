@@ -59,7 +59,12 @@ C:\Users\MyUserName\quokka\quokka-env\Scripts activate
 (quokka-env)~/quokka-env/quokka$ youreditor quokka/local_settings.py
 ######## YOUR EDITOR ################
 
-MONGODB_SETTINGS = {'DB': "the_name_of_your_mongo_database"}
+# MONGO
+MONGODB_DB = "quokka_db"
+MONGODB_HOST = 'localhost'
+MONGODB_PORT = 27017       #need to be integer
+MONGODB_USERNAME = None    #string
+MONGODB_PASSWORD = None    #string
 
 ######################################
 ```
